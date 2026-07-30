@@ -1,0 +1,42 @@
+[
+  {
+    "query": "هوش مصنوعی چیست؟",
+    "relevant_doc_ids": ["doc_1"]
+  },
+  {
+    "query": "تفاوت یادگیری ماشین و یادگیری عمیق چیست؟",
+    "relevant_doc_ids": ["doc_1"]
+  },
+  {
+    "query": "مدل BAAI/bge-m3 چیست؟",
+    "relevant_doc_ids": ["doc_2"]
+  },
+  {
+    "query": "RAG چیست؟",
+    "relevant_doc_ids": ["doc_5"]
+  },
+  {
+    "query": "Chromadb چیست؟",
+    "relevant_doc_ids": ["doc_4"]
+  },
+  {
+    "query": "مدل‌های زبان بزرگ چه کاربردی دارند؟",
+    "relevant_doc_ids": ["doc_3"]
+  },
+  {
+    "query": "Precision@k یعنی چه؟",
+    "relevant_doc_ids": ["doc_6"]
+  },
+  {
+    "query": "یادگیری عمیق چیست؟",
+    "relevant_doc_ids": ["doc_1"]
+  },
+  {
+    "query": "سیستم RAG چگونه کار می‌کند؟",
+    "relevant_doc_ids": ["doc_5"]
+  },
+  {
+    "query": "چه متریک‌هایی برای ارزیابی سیستم‌های جستجو استفاده می‌شود؟",
+    "relevant_doc_ids": ["doc_6"]
+  }
+]

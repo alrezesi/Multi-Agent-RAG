@@ -1,0 +1,186 @@
+{
+  "metrics": {
+    "avg_precision@5": 0.19999999999999998,
+    "avg_recall@5": 1.0,
+    "avg_mrr": 1.0,
+    "avg_hit_rate@5": 1.0,
+    "total_queries": 10,
+    "total_retrieved_docs": 60,
+    "total_relevant_docs": 10,
+    "k": 5
+  },
+  "results": [
+    {
+      "query": "هوش مصنوعی چیست؟",
+      "retrieved_ids": [
+        "doc_1",
+        "doc_3",
+        "doc_6",
+        "doc_4",
+        "doc_5",
+        "doc_2"
+      ],
+      "relevant_ids": [
+        "doc_1"
+      ],
+      "answer": "هوش مصنوعی (AI) شاخه‌ای از علوم رایانه است که به ساخت ماشین‌های هوشمند می‌پردازد.",
+      "success": true,
+      "error": null
+    },
+    {
+      "query": "تفاوت یادگیری ماشین و یادگیری عمیق چیست؟",
+      "retrieved_ids": [
+        "doc_1",
+        "doc_3",
+        "doc_6",
+        "doc_5",
+        "doc_4",
+        "doc_2"
+      ],
+      "relevant_ids": [
+        "doc_1"
+      ],
+      "answer": "با توجه به اطلاعات موجود، یادگیری ماشین شاخه‌ای از علوم رایانه است که به ساخت ماشین‌های هوشمند می‌پردازد. یادگیری عمیق زیرمجموعه‌های آن است. \n\n**I couldn't find this information in the provided documents.**",
+      "success": true,
+      "error": null
+    },
+    {
+      "query": "مدل BAAI/bge-m3 چیست؟",
+      "retrieved_ids": [
+        "doc_2",
+        "doc_5",
+        "doc_3",
+        "doc_6",
+        "doc_1",
+        "doc_4"
+      ],
+      "relevant_ids": [
+        "doc_2"
+      ],
+      "answer": "مدل BAAI/bge-m3 یک مدل چندزبانه برای تولید بردارهای متنی است که عملکرد بسیار خوبی در زبان فارسی و جستجوی معنایی دارد.",
+      "success": true,
+      "error": null
+    },
+    {
+      "query": "RAG چیست؟",
+      "retrieved_ids": [
+        "doc_5",
+        "doc_6",
+        "doc_1",
+        "doc_2",
+        "doc_3",
+        "doc_4"
+      ],
+      "relevant_ids": [
+        "doc_5"
+      ],
+      "answer": "RAG مخفف **تولید افزوده شده با بازیابی** است.",
+      "success": true,
+      "error": null
+    },
+    {
+      "query": "Chromadb چیست؟",
+      "retrieved_ids": [
+        "doc_4",
+        "doc_3",
+        "doc_6",
+        "doc_5",
+        "doc_1",
+        "doc_2"
+      ],
+      "relevant_ids": [
+        "doc_4"
+      ],
+      "answer": "Chromadb یک دیتابیس вектор داده‌ای open-source است که برای ذخیره و پرسش اتمسپی  طراحی شده است.",
+      "success": true,
+      "error": null
+    },
+    {
+      "query": "مدل‌های زبان بزرگ چه کاربردی دارند؟",
+      "retrieved_ids": [
+        "doc_3",
+        "doc_2",
+        "doc_5",
+        "doc_6",
+        "doc_4",
+        "doc_1"
+      ],
+      "relevant_ids": [
+        "doc_3"
+      ],
+      "answer": "مدل‌های زبان بزرگ (LLMs) مانند GPT-4 و Claude، با استفاده از数据集‌های متن عظیم، به تولید متن شبیه به انسان و انجام وظایف پیچیده reasoning کمک می‌کنند.",
+      "success": true,
+      "error": null
+    },
+    {
+      "query": "Precision@k یعنی چه؟",
+      "retrieved_ids": [
+        "doc_6",
+        "doc_5",
+        "doc_3",
+        "doc_1",
+        "doc_4",
+        "doc_2"
+      ],
+      "relevant_ids": [
+        "doc_6"
+      ],
+      "answer": "Precision@k به معنای نسبت از k سند بازیابی‌شده، واقعاً مرتبط هستند.",
+      "success": true,
+      "error": null
+    },
+    {
+      "query": "یادگیری عمیق چیست؟",
+      "retrieved_ids": [
+        "doc_1",
+        "doc_3",
+        "doc_6",
+        "doc_4",
+        "doc_5",
+        "doc_2"
+      ],
+      "relevant_ids": [
+        "doc_1"
+      ],
+      "answer": "یادگیری عمیق زیرمجموعه یادگیری ماشین است.",
+      "success": true,
+      "error": null
+    },
+    {
+      "query": "سیستم RAG چگونه کار می‌کند؟",
+      "retrieved_ids": [
+        "doc_5",
+        "doc_6",
+        "doc_2",
+        "doc_3",
+        "doc_1",
+        "doc_4"
+      ],
+      "relevant_ids": [
+        "doc_5"
+      ],
+      "answer": "در سیستم RAG، ابتدا اسناد مرتبط از دیتابیس برداری پیدا می‌شود و سپس به مدل زبان بزرگ داده می‌شوند تا پاسخ دقیق‌تری تولید کنند.",
+      "success": true,
+      "error": null
+    },
+    {
+      "query": "چه متریک‌هایی برای ارزیابی سیستم‌های جستجو استفاده می‌شود؟",
+      "retrieved_ids": [
+        "doc_6",
+        "doc_5",
+        "doc_3",
+        "doc_4",
+        "doc_2",
+        "doc_1"
+      ],
+      "relevant_ids": [
+        "doc_6"
+      ],
+      "answer": "در متن، متریک \"Precision@k\" برای ارزیابی سیستم‌های جستجو استفاده می‌شود.",
+      "success": true,
+      "error": null
+    }
+  ],
+  "total_queries": 10,
+  "k": 5
+}
