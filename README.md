@@ -418,12 +418,6 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📄 License
-
-Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
-
----
-
 ## 🙏 Acknowledgements
 
 - [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) - Embedding model
