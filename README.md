@@ -141,7 +141,6 @@ A production-ready **Multi-Agent Retrieval-Augmented Generation (RAG)** system b
 
 ### Step 1: Clone the Repository
 
-```bash
 git clone https://github.com/alrezesi/Multi-Agent-RAG.git
 cd Multi-Agent-RAG
 Step 2: Create Virtual Environment
